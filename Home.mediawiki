@@ -8,13 +8,13 @@ This'll likely only be a sandbox. goto [eldrickwt.github.io EldrickWT.Github.io]
 {| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 800px; height: 500px;"
 |+GTA Online Vehicle Export List with expected range of cash rewards
 |-
-!scope="col"
+!
 |Vehicle
-!scope="col"
+!
 |Normal LSC Sale Value - 10% of Retail
-!scope="col"
+!
 |SMS List Value Range - 15% of Retail
-!scope="col"
+!
 |High Priority Value Range - 20% of Retail
 |-
 |[[Bagger]]
