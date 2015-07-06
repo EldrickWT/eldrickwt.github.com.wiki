@@ -6,7 +6,6 @@ This'll likely only be a sandbox. goto <a href="http://eldrickwt.github.io/" Eld
 ==Simeon Cars Requested==
 
 {| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 800px; height: 500px;"
-|+GTA Online Vehicle Export List with expected range of cash rewards
 |-
 |Vehicle
 |Normal LSC Sale Value - 10% of Retail
