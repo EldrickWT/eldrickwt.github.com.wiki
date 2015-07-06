@@ -2,31 +2,20 @@ Welcome to the eldrickwt.github.com wiki!
 
 This'll likely only be a sandbox. goto [eldrickwt.github.io EldrickWT.Github.io] instead.
 
-<hr>
+-----
 ==Simeon Cars Requested==
 
 {| class="article-table" border="1" cellpadding="1" cellspacing="1" style="width: 800px; height: 500px;"
 |+GTA Online Vehicle Export List with expected range of cash rewards
 |-
-! scope="col" |Vehicle
-! scope="col" |
-<p style="text-align:center;">Normal LSC</p>
-
-<p style="text-align:center;">Sale Value</p>
-
-<p style="text-align:center;">10% of Retail</p>
-! scope="col" |
-<p style="text-align:center;">SMS List</p>
-
-<p style="text-align:center;">Value ''Range''<nowiki>*</nowiki></p>
-
-<p style="text-align:center;">15% of Retail</p>
-! scope="col" |
-<p style="text-align:center;">High Priority</p>
-
-<p style="text-align:center;">Value ''Range''<nowiki>*</nowiki></p>
-
-<p style="text-align:center;">20% of Retail</p>
+! scope="col"
+|Vehicle
+! scope="col"
+|Normal LSC Sale Value - 10% of Retail
+! scope="col"
+|SMS List Value Range - 15% of Retail
+! scope="col"
+|High Priority Value Range - 20% of Retail
 |-
 |[[Bagger]]
 |$1,600
@@ -128,4 +117,3 @@ This'll likely only be a sandbox. goto [eldrickwt.github.io EldrickWT.Github.io]
 |$12,000
 |$15,940 - $16,074
 |}
-
