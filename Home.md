@@ -112,3 +112,5 @@ This'll likely only be a sandbox. goto <a href="http://eldrickwt.github.io/" Eld
 |$12,000
 |$15,940 - $16,074
 |}
+
+![Selfie With Tractor Trailer](selfiewithgoliath.png)
