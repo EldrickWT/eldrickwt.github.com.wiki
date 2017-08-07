@@ -1,1 +1,1 @@
-![Selfie](https://github.com/EldrickWT/wiki/selfiewithgoliath.png)
+![Selfie](https://github.com/EldrickWT/eldrickwt.github.com/blob/master/selfiewithgoliath.png)
